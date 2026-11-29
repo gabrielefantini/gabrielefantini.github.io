@@ -269,7 +269,9 @@ Classes (colors adapt to the theme):
 | `fade` | 25% opacity, for "before" states, ghosts, areas |
 
 Lines need `fill="none"` when drawn with `<path>`. Set `stroke-width` explicitly (2–3 for the
-main objects, 1 for helpers). Keep the viewBox around 400–560 wide; text around 13–15 units.
+main objects, 1 for helpers). Keep the viewBox around 400–560 wide; text around 13–15 units. Figures are stretched to
+560px, so a narrower figure gets oversized text: give it `style="max-width: Wpx"` on the `<svg>`,
+with W its viewBox width (e.g. `viewBox="0 0 300 200" style="max-width: 300px"`).
 Never use hard-coded colors (to paint the page background, e.g. to cut a hole, use
 `style="fill: var(--bg)"`). Any `id` (for `clipPath`, `marker`, `mask`) must be unique on the page:
 prefix it with the paper and date, e.g. `id="m-2026-11-25-arrow"`, because the previous day's
